@@ -19,4 +19,4 @@ This is the Aard skill component of modReflexes. It enhances Aard's secondary ca
 This is the speed component of modReflexes. It grants the Witcher increased speed either based on skill levels of certain skills or just a universal speed boost.
 
 1. Usage
-2. Preset Options
+2. [Preset Options](https://github.com/cvax/modReflexes/wiki/Preset-Options-for-Witcher-Reflex)
