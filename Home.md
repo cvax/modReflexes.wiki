@@ -1,4 +1,3 @@
-<img src="https://staticdelivery.nexusmods.com/mods/952/images/956-1-1446666411.png" width="600">
 # What is modReflexes?
 modReflexes is a Witcher 3 mod that adds a brand new Aard skill directly into the skill tree. It also enables the player to increase Geralt/Ciri's speed of attacking and dodging.
 
