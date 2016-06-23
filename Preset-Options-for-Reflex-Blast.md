@@ -12,4 +12,3 @@ Geralt Speed Boost % | When in Reflex Blast, Geralt gains a speed boost for all 
 Geralt Base Damage % | When in Reflex Blast, Geralt's damage is decreased to this percentage to prevent the skill from becoming overpowered.
 Skill Level 2 Damage Boost % | Damage multiplier when leveling up Reflex Blast to level 2.
 Freezes Enemies | Freezes enemies caught in the Reflex Blast
-

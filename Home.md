@@ -4,7 +4,9 @@ modReflexes is a Witcher 3 mod that adds a brand new Aard skill directly into th
 ### Design Philosophy
 modReflexes evolved out of my original work on modReflexBlast and modWitcherReflex. The original design philosophy was to create a Witcher that was as kickass as Afro Samurai in defeating groups of enemies at a time. The Reflex Blast design was then also heavily influenced by Za Waruldo from JoJo's Bizarre Adventure. (See YouTube links below)
 
-[![Afro Samurai](http://img.youtube.com/vi/AKMFcZ4HzgY/0.jpg)](http://www.youtube.com/watch?v=AKMFcZ4HzgY) [![Za Waruldo](http://img.youtube.com/vi/DefXS17jZwE/0.jpg)](https://www.youtube.com/watch?v=DefXS17jZwE)
+[![Afro Samurai](http://img.youtube.com/vi/AKMFcZ4HzgY/0.jpg)](http://www.youtube.com/watch?v=AKMFcZ4HzgY)
+
+[![Za Waruldo](http://img.youtube.com/vi/DefXS17jZwE/0.jpg)](https://www.youtube.com/watch?v=DefXS17jZwE)
 
 Since both of my original mods were intended to strengthen Geralt's abilities via speed (a.k.a. reflexes) I eventually decided to combine the two into a single mod to create the ultimate badass, speeded Witcher.
 
