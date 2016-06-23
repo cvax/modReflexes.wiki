@@ -1,9 +1,3 @@
-# Developer Resources
-
-This page provides information for fellow mod developers that may want to contribute or fork this mod.
-
-
-
 ## Git Branches
 
 The [master](https://github.com/cvax/modreflexes/tree/master) branch will have the most cutting edge [live changes](https://github.com/cvax/modreflexes/commits/master). This may be buggy and might not even compile. If you want a more stable branch, use one of the version numbered milestone branches.
