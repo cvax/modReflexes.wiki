@@ -14,11 +14,11 @@ Since both of my original mods were intended to strengthen Geralt's abilities vi
 This is the Aard skill component of modReflexes. It enhances Aard's secondary cast, Aard Sweep, into a time capsule bomb that slows enemy movement substantially while allowing Geralt to move fast and land lethal strikes.
 
 1. Usage
-2. [Preset Options](https://github.com/cvax/modReflexes/wiki/Preset-Options-for-Reflex-Blast)
+2. [Preset Options](https://github.com/cvax/modReflexes/wiki/Preset-Options#reflex-blast)
 3. Uninstallation
 
 # Witcher Reflex
 This is the speed component of modReflexes. It grants the Witcher increased speed either based on skill levels of certain skills or just a universal speed boost.
 
 1. Usage
-2. [Preset Options](https://github.com/cvax/modReflexes/wiki/Preset-Options-for-Witcher-Reflex)
+2. [Preset Options](https://github.com/cvax/modReflexes/wiki/Preset-Options#witcher-reflex)
