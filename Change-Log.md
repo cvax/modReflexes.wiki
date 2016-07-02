@@ -1,3 +1,7 @@
+v1.50
+
+- Reimplemented to use modCustomSkillsFramework to improve future compatibility
+
 v1.40.1
 
 - Improved merge compatibility with modKNGULM

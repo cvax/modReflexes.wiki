@@ -4,6 +4,19 @@ The [master](https://github.com/cvax/modreflexes/tree/master) branch will have t
 
 
 
+# Dependencies
+
+This mod utilizes my modCustomSkillsFramework ([NexusMods](http://www.nexusmods.com/witcher3/mods/1758/?) / [GitHub](https://github.com/cvax/modCustomSkillsFramework)). You will be required to install it before you can use this mod.
+
+### Instructions
+
+1. Copy `modCustomSkillsFramework` to `\Mods\`
+2. Copy ```modReflexes``` to `\Mods\`
+3. Script Merger
+4. In-game menu for Reflexes > Reflex Blast, set the enable option to on
+
+
+
 ## Packing / Building the Mod
 
 You will first need these build tools to completely build this mod.
