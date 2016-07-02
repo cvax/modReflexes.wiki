@@ -1,5 +1,3 @@
-# Change Log
-
 v1.40.1
 
 - Improved merge compatibility with modKNGULM
